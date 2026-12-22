@@ -9,3 +9,4 @@ npm-debug.log*
 desktop.ini
 *.ico
 !media/main_icon.ico
+*.ico
